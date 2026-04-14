@@ -1,4 +1,4 @@
-# TRON WALLET & REACT INTEGRATION
+0xfaa9ff80d01d6dfdbaad1ef46f19f1ad6fa9ac64# TRON WALLET & REACT INTEGRATION
 
 ![Preview](src/Screenshot.png)
 
